@@ -27,7 +27,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.0.0",
     "@vitejs/plugin-vue": "^6.0.0",
-    "rollup": "^4.1.4",
+    "rollup": "^5.0.0",
     "rollup-plugin-postcss": "^4.0.2"
   }
 }
